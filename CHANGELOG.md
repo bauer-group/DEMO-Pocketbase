@@ -4,6 +4,17 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.2.7](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.6...v0.2.7) (2026-12-06)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump terser from 5.48.0 to 5.51.4 in /frontend ([#61](https://github.com/bauer-group/DEMO-Pocketbase/issues/61)) ([c367875](https://github.com/bauer-group/DEMO-Pocketbase/commit/c367875bc0b49b0468bffdb67410849d5565fcb1))
+
+### 🔧 Maintenance
+
+* **deps-dev:** bump the dev-dependencies group ([#53](https://github.com/bauer-group/DEMO-Pocketbase/issues/53)) ([219b294](https://github.com/bauer-group/DEMO-Pocketbase/commit/219b294e1aab97173f3ff6fe9d3e2941081f2d29))
+* **deps-dev:** bump the dev-dependencies group ([#57](https://github.com/bauer-group/DEMO-Pocketbase/issues/57)) ([5d22faa](https://github.com/bauer-group/DEMO-Pocketbase/commit/5d22faa47b8bb73f1a103cb34774dddbd3ce7eef))
+
 ## [0.2.6](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.5...v0.2.6) (2026-11-23)
 
 ### 🐛 Bug Fixes
