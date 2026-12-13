@@ -4,6 +4,17 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.2.8](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.7...v0.2.8) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* **docker:** bump alpine from 3.24 to 3.25 in /pocketbase ([#63](https://github.com/bauer-group/DEMO-Pocketbase/issues/63)) ([94d2c84](https://github.com/bauer-group/DEMO-Pocketbase/commit/94d2c84495233b6a17fe24081caceb8bbbb4da14))
+
+### 🔧 Maintenance
+
+* **deps:** updated cross-spawn to 7.1.2 ([9849795](https://github.com/bauer-group/DEMO-Pocketbase/commit/984979536176e55ed541a8b415f9b1301d93aa9c))
+* **deps:** updated glob to 14.0.8 and minimatch to 11.0.11 ([28c00c3](https://github.com/bauer-group/DEMO-Pocketbase/commit/28c00c323b2294b5b5757be9b9ed796116083c2c))
+
 ## [0.2.7](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.6...v0.2.7) (2026-12-06)
 
 ### 🐛 Bug Fixes
