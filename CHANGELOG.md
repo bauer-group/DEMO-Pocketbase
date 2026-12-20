@@ -4,6 +4,13 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.2.11](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.10...v0.2.11) (2026-12-20)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump lucide-react from 1.90.0 to 1.94.0 in /frontend ([#67](https://github.com/bauer-group/DEMO-Pocketbase/issues/67)) ([081755b](https://github.com/bauer-group/DEMO-Pocketbase/commit/081755b227afcb1d5327aa8d84e2ac63b859ca09))
+* **deps:** bump the radix group across 1 directory with 6 updates ([#64](https://github.com/bauer-group/DEMO-Pocketbase/issues/64)) ([94aa44c](https://github.com/bauer-group/DEMO-Pocketbase/commit/94aa44c4fbd8257beac7875de4f52f28acc16452))
+
 ## [0.2.10](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.9...v0.2.10) (2026-12-14)
 
 ### 🐛 Bug Fixes
