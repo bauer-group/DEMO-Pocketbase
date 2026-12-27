@@ -4,6 +4,12 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.2.14](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.13...v0.2.14) (2026-12-27)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump dompurify from 3.5.1 to 3.5.2 in /frontend ([#72](https://github.com/bauer-group/DEMO-Pocketbase/issues/72)) ([58c0e9b](https://github.com/bauer-group/DEMO-Pocketbase/commit/58c0e9ba19286260bc5ece03e81bd31305e39b35))
+
 ## [0.2.13](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.12...v0.2.13) (2026-12-27)
 
 ### 🐛 Bug Fixes
