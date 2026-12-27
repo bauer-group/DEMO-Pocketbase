@@ -4,6 +4,12 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.2.13](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.12...v0.2.13) (2026-12-27)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump the radix group in /frontend with 6 updates ([#69](https://github.com/bauer-group/DEMO-Pocketbase/issues/69)) ([4e92b5c](https://github.com/bauer-group/DEMO-Pocketbase/commit/4e92b5ce23e0a0f9eb4aaf809cadc3d65d76f3d0))
+
 ## [0.2.12](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.11...v0.2.12) (2026-12-20)
 
 ### 🐛 Bug Fixes
