@@ -4,6 +4,12 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.2.16](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.15...v0.2.16) (2026-12-30)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump minimatch from 11.0.11 to 11.0.31 in /frontend ([#73](https://github.com/bauer-group/DEMO-Pocketbase/issues/73)) ([0202230](https://github.com/bauer-group/DEMO-Pocketbase/commit/0202230e7dabe5995c5b745925caad5b6674e10b))
+
 ## [0.2.15](https://github.com/bauer-group/DEMO-Pocketbase/compare/v0.2.14...v0.2.15) (2026-12-27)
 
 ### 🐛 Bug Fixes
